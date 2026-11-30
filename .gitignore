@@ -1,0 +1,10 @@
+__pycache__/
+.ruff_cache/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+.env
+config.json
+presets-*.json
